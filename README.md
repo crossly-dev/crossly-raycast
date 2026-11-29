@@ -80,6 +80,19 @@ npm run lint     # ray lint: ESLint, Prettier, manifest and icon checks
 
 Requires Node 22.22 or newer and Raycast.
 
+### Demo data (no Crossly account needed)
+
+`scripts/mock-server.mjs` (plain Node, no dependencies) answers every endpoint above with made-up demo data in the
+real response shapes. Use it for screenshots or to try the commands offline:
+
+```bash
+npm run mock     # http://localhost:4599
+```
+
+Then set the extension's **Crossly URL** preference to `http://localhost:4599` and the token to any value starting
+with `crossly_pat_` (`crossly_pat_invalid` returns 401, to see the invalid-token screens). Writes (delist, crosspost,
+offer replies) change the demo data in memory until the server restarts.
+
 ## License
 
 [MIT](LICENSE)
