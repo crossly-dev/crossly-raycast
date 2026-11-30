@@ -93,6 +93,12 @@ Then set the extension's **Crossly URL** preference to `http://localhost:4599` a
 with `crossly_pat_` (`crossly_pat_invalid` returns 401, to see the invalid-token screens). Writes (delist, crosspost,
 offer replies) change the demo data in memory until the server restarts.
 
+## Links
+
+- [Create a free Crossly account](https://crossly.net/register)
+- [API quickstart](https://crossly.net/docs/api-quickstart)
+- [All Crossly developer tools](https://github.com/crossly-dev)
+
 ## License
 
 [MIT](LICENSE)
